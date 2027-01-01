@@ -1,5 +1,6 @@
 # Only packs belong here, never music or pictures.
 *
+!*/
 !.gitignore
 !README.md
 !*.chartpack
